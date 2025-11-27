@@ -1,0 +1,173 @@
+.main{
+    border: 1px solid black;
+}
+.top-header{
+    background-image: url(../image/istockphoto-1947499362-612x612.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    height: 65vh;
+    padding:0px;
+}
+.top-header h1{
+    font-size: 30px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: rgb(17, 17, 23);
+    margin: 10px 0px 5px 0px;
+    padding: 10px 0px 10px 0px;
+}
+.top-header h5{
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: rgb(22, 22, 34);
+    margin: 5px 0px 5px 0px;
+}
+.heading{
+    padding: 0 !important;
+}
+.nav-menu{
+padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+.nav-menu ul li{
+    display: inline;
+    list-style: none;
+}
+.nav-menu ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: capitalize;
+    border-right: 1px solid black;
+        padding: 0px 73px;
+}
+.nav-menu ul{
+    background-color: #847f7f82;
+    padding: 0px 0px 0px 0px;
+}
+.main-menu{
+    margin-top: 25px !important;
+}
+.main-menu ul li{
+    list-style: none;
+    display:block;
+    text-transform: capitalize;
+    padding: 5px 0px;
+    margin-left: 12px;
+}
+.main-menu ul{
+    padding-left: 20px;
+    border: 1px double black;
+    border-radius: 5px
+}
+.main-menu h2{
+    font-size: 25px;
+    text-transform: capitalize;
+    text-align: left;
+}   
+.main-menu ul li a{
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    padding-right: 20-x;
+}
+.main-menu ul li a:hover{
+    color: rgb(132, 98, 53);
+}
+.gallery-content{
+    float: right;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 200;
+    line-height: 27px;
+} 
+.gallery-content h2{
+    font-weight:  500;
+    font-size: 25px;
+    text-transform: capitalize;
+    margin-top: 45px;
+}
+.bottom-left h1{
+    font-weight:  500;
+    font-size: 25px;
+    text-transform: capitalize;
+    margin-top: 15px;
+}
+.bottom-left p{
+    font-size: 16px;
+    font-weight: 200;
+    line-height: 20px;
+    text-transform: capitalize;
+    text-align: left;
+   line-height: 1.5;
+}
+.bottom-right h1{
+     font-weight:  500;
+    font-size: 25px;
+    text-transform: capitalize;
+    margin-top: 18px;
+}
+.bottom-right p{
+    font-size: 16px;
+    font-weight: 200;
+    line-height: 20px;
+    text-transform: capitalize;
+    text-align: left;
+    padding: 2px 5px;
+}
+.btn-1{
+    background-color:cadetblue ;
+    color: azure;
+    font-size: 13px;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+        margin-top: 49px;
+}
+.btn-1:hover{
+    background-color: darkgoldenrod;
+    color: black;
+}
+.btn-2{
+    background-color:cadetblue ;
+    color: azure;
+    font-size: 13px;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+}
+.btn-2:hover{
+    background-color: darkgoldenrod;
+    color: black;
+}
+.block-content{
+    float: left;
+    border: 1px dotted black;
+    border-radius: 5px;
+    width: 100%;
+    text-align: justify;
+    margin-top: 5px;
+    margin-left: 0px;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+
+}
+
+.block-content p{
+    text-transform: capitalize;
+    white-space: normal;
+    padding: 8px 8px;
+    color: purple;
+    line-height: 27.5px;
+}
+.block-content h3{
+    padding-left: 33px;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-transform: capitalize;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 16px;
+}
